@@ -1,0 +1,1 @@
+import org.mindrot.jbcrypt.BCrypt; public class Test { public static void main(String[] args) { System.out.println("Hash Check: " + BCrypt.checkpw("admin", "$2a$10$tZ2i84F.vN79fE.O5Vsh6eKvxPzQzOspM.m9r2yRsh37T6D.r6E.C")); } }
